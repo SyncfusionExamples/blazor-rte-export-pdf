@@ -1,12 +1,8 @@
-﻿@page "/"
+@page "/"
 
-@using System;
-@using System.IO;
-@using System.Threading.Tasks;
-@using Syncfusion.Pdf;
-@using Syncfusion.HtmlConverter;
-@using Syncfusion.Blazor.RichTextEditor;
-@using Syncfusion.Blazor.Buttons;
+@using Syncfusion.Pdf
+@using Syncfusion.HtmlConverter
+@using Syncfusion.Blazor.Buttons
 
 <div style="width:800px">
     <SfRichTextEditor ID="exportRTEintoPDF" @bind-Value="@rteValue" SaveInterval="1">
